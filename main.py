@@ -11,21 +11,21 @@ Why the sentence works, beat by beat:
 - "but by abolishing the shared app" is the turn: the contest is not
   who designs one product for millions better, but whether the
   product stays shared at all.
-- "your apps rebuilt nightly around your habits" gives the concrete
-  mechanism: continuous, per-person revision fitted to one user's
-  actual routines, not a generic promise of speed or personalization.
-- "for an audience of one no human team can afford" lands the
-  economic asymmetry. A human team could build this for one person;
-  it just cannot justify staffing it, and agents remove that floor.
+- "yours rebuilt nightly" gives the concrete mechanism: continuous,
+  per-person revision, not a generic promise of speed.
+- "for an audience of one" lands the economic asymmetry: no human
+  team can justify staffing software maintained for a single user,
+  and agents remove that floor. The whole sentence is 165
+  characters, inside the 180-character gate in the kit's RULES.txt
+  (an earlier 214-character draft would have failed that gate).
 """
 
 import os
 
 LINE = (
     "Agents will ship better everyday apps by the end of 2027, not by "
-    "out-designing humans but by abolishing the shared app: your apps "
-    "rebuilt nightly around your habits, for an audience of one no "
-    "human team can afford."
+    "out-designing humans but by abolishing the shared app: yours "
+    "rebuilt nightly for an audience of one."
 )
 OUTPUT_PATH = "/output/entry.txt"
 
